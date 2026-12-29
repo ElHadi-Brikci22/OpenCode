@@ -16,6 +16,7 @@ Utilise ce skill pour rédiger ta réponse finale quand la tâche a mobilisé pl
 6. **Risques et limites** : ce qui reste fragile, non couvert ou supposé.
 7. **Prochaines étapes** : actions concrètes, avec le responsable (`@dev-lead`, `@learning`, ou l'utilisateur).
 8. **Basculements de modèle** : tableau `Heure | Agent | De → Vers | Raison (limite atteinte/expiration/erreur) | Impact (reprise depuis…)` — même si aucun basculement, écrire « Aucun basculement ». Pour l'orchestrateur uniquement : ajouter la section « Détail par agent » (tableau de synthèse Agent | Résultat | Modèle utilisé | Basculement, traçabilité par agent conservée).
+9. **Checkpoint** (obligatoire pour l'orchestrateur) : si déclenché — seuil/mode (≥75 % ou manuel), chemin du fichier MD `docs/session-history/…`, allègement choisi ; sinon ligne « Aucun checkpoint ». Détail : `docs/session-checkpoint.md`.
 
 ## Règles de rédaction
 - **Factuel uniquement** : n'annonce jamais un résultat que tu n'as pas observé. Si quelque chose n'a pas été testé, écris-le.
@@ -52,6 +53,9 @@ Utilise ce skill pour rédiger ta réponse finale quand la tâche a mobilisé pl
 | Heure | Agent | De → Vers | Raison | Impact |
 |---|---|---|---|---|
 - <ou « Aucun basculement »>
+
+### Checkpoint (orchestrateur uniquement)
+- <seuil/mode déclencheur, chemin du fichier MD, allègement choisi — ou « Aucun checkpoint »>
 
 ### Détail par agent (orchestrateur uniquement)
 | Agent | Résultat | Modèle utilisé | Basculement |

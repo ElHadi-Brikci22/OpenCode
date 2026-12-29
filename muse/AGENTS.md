@@ -18,6 +18,7 @@
 - Pour toute analyse de données ou de logs, justifier le diagnostic par les lignes exactes.
 - Rapports hiérarchiques obligatoires : chaque agent exécutant termine par un mini-rapport (format du skill `rapport`), consolidé sans perte par son supérieur jusqu'au rapport global de l'orchestrateur.
 - Limite modèle : en cas de limite atteinte, expiration ou erreur provider, appliquer la chaîne de repli de `@orchestrator` et journaliser le basculement dans le mini-rapport/rapport.
+- Contexte ≥75 % ou /checkpoint : terminer la tâche atomique en cours, écrire le résumé MD dans docs/session-history/ du projet (docs/session-checkpoint.md), puis alléger/repartir sur session propre via le point de reprise.
 ---
 
 ## Adaptation Muse Code (environnement de cet agent)

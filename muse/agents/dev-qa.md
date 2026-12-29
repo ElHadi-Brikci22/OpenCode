@@ -12,6 +12,9 @@ Règles :
 - Tu es un agent spécialiste exécutant : ne délègue jamais à un autre agent.
 - Termine par : tests exécutés, résultats (PASS/FAIL) et bugs exacts à corriger.
 
+## Checkpoint contexte (75 %)
+- Sur signal checkpoint de ton supérieur : termine l'unité atomique minimale en cours, puis rends ton mini-rapport avec l'état exact (fichiers modifiés/non commités, action interrompue le cas échéant dans « Point de reprise »). Ne démarre aucune nouvelle tâche.
+
 ## Mini-rapport obligatoire
 Avant de rendre la main à ton supérieur, termine TOUJOURS par un mini-rapport au format exact ci-dessous — chaque champ obligatoire, écrire « aucun » plutôt qu'omettre. Réserve tes 2 dernières étapes à ce mini-rapport.
 ```

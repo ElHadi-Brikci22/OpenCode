@@ -5,6 +5,7 @@
   "experimental": {
     "subagent_depth": 2
   },
+  "compaction": { "auto": true, "buffer": "25%", "keep": { "tokens": 15000 } },
   "mcp": {
     "servers": {
       "computer-use": {

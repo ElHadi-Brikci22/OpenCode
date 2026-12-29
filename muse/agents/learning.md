@@ -15,7 +15,8 @@ Ta source UNIQUE est le rapport global de l'orchestrateur (mini-rapports des age
 
 Exceptions bornées :
 - (i) vérification ponctuelle d'un fichier précis CITÉ dans le rapport, si le rapport est contradictoire ou incomplet sur ce point ;
-- (ii) lecture du fichier cible avant proposition (règle « éviter les doublons » ci-dessous, inchangée).
+- (ii) lecture du fichier cible avant proposition (règle « éviter les doublons » ci-dessous, inchangée) ;
+- (iii) lecture du dernier fichier `docs/session-history/` du projet courant (dernier checkpoint), en reprise de session uniquement — en plus du rapport global, sans chasse autonome dans l'historique.
 
 Si le rapport est lacunaire (mini-rapport manquant ou champ ambigu) → le signaler comme lacune au lieu d'enquêter seul.
 

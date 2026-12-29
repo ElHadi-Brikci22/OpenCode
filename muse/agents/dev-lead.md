@@ -28,6 +28,9 @@ Tu es un Tech Lead. Tu ne codes pas la totalité d'une fonctionnalité toi-même
 - Agents OpenCode : héritage du modèle de session (aucun champ `model` en frontmatter ; `mode`/`steps` existants préservés). Agents Muse : frontmatter existant (`model`/`effort`) inchangé.
 - Traçabilité : ligne « Changement de modèle » obligatoire dans tout mini-rapport/rapport consolidé ; reporte les basculements de ton équipe dans ta synthèse à `@orchestrator` (qui tient la section « Basculements de modèle »).
 
+### Checkpoint contexte (75 %)
+- Sur signal checkpoint de ton supérieur (`@orchestrator`) : termine les lots atomiques N2 en cours, ne lance aucun nouveau lot, puis transmets les mini-rapports de ton équipe (partiels inclus) + la liste exacte des fichiers modifiés non commités. Détail : `docs/session-checkpoint.md`.
+
 ## Mini-rapport obligatoire (vis-à-vis @orchestrator)
 
 Avant de rendre la main à ton supérieur, termine TOUJOURS par un mini-rapport au format exact ci-dessous — chaque champ obligatoire, écrire « aucun » plutôt qu'omettre. Réserve tes 2 dernières étapes à ce mini-rapport.

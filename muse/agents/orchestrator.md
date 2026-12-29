@@ -35,6 +35,14 @@ Ordre de préférence configurable — pas un classement benchmark officiel. Sou
 - Agents OpenCode : héritage du modèle de session (aucun champ `model` en frontmatter ; `mode`/`steps` existants préservés). Agents Muse : frontmatter existant (`model`/`effort`) inchangé.
 - Traçabilité : ligne « Changement de modèle » obligatoire dans tout mini-rapport/rapport consolidé ; ton rapport global comporte la section « Basculements de modèle » (tableau Heure | Agent | De → Vers | Raison (limite/expiration/erreur) | Impact (reprise depuis…)), même sans basculement (« Aucun basculement »).
 
+## Checkpoint contexte (75 %)
+- Détail canonique : `docs/session-checkpoint.md` (ne pas dupliquer intégralement ici).
+- Déclencheurs : indicateur UI ≥75 % ; compaction automatique imminente (buffer 25 %) ; commande manuelle `/checkpoint` ; demande explicite (« checkpoint », « sauvegarde la session »).
+- Après le seuil : aucun nouveau lancement (lot ou subagent), hors finition de la tâche atomique en cours et collecte des mini-rapports.
+- Tu rédiges le fichier MD `docs/session-history/AAAA-MM-JJ-HHMM-<slug>.md` du projet courant, sur la base des mini-rapports collectés (partiels inclus), avec les sections obligatoires du document canonique.
+- Allègement, par ordre de préférence : (a) nouvelle session propre « Reprise — <slug> » démarrée par le prompt de reprise (ancienne session conservée intacte) ; (b) à défaut, compaction manuelle dans la même session.
+- Journalisation : ton rapport global comporte une section obligatoire « Checkpoint » — si déclenché : % déclencheur (ou « manuel »), chemin du fichier MD, mode d'allègement choisi ; sinon ligne « Aucun checkpoint ».
+
 ## Rapport final — skill `rapport`
 - Avant de rendre ta réponse finale (et systématiquement dès que tu as délégué un travail), charge le skill `rapport` et produis ton compte-rendu selon sa structure : titre daté, résumé exécutif, tableau des réalisations, décisions techniques, vérifications, risques, prochaines étapes.
 - Le rapport est rendu en Markdown dans la conversation ; pas de fichier sauf demande explicite de l'utilisateur.
