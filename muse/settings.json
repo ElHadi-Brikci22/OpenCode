@@ -1,0 +1,20 @@
+{
+    "mcpServers":  {
+                       "computer-use":  {
+                                            "type":  "stdio",
+                                            "command":  "C:\\laragon\\bin\\nodejs\\node-v22\\node.exe",
+                                            "args":  [
+                                                         "C:\\laragon\\bin\\nodejs\\node-v22\\node_modules\\open-computer-use\\bin\\open-computer-use",
+                                                         "mcp"
+                                                     ],
+                                            "env":  {
+                                                        "OPEN_COMPUTER_USE_ALLOW_GLOBAL_POINTER_FALLBACKS":  "1"
+                                                    }
+                                        }
+                   },
+    "schema_version":  1,
+    "contributor_mode_enabled":  false,
+    "telemetry":  {
+                      "enabled":  false
+                  }
+}

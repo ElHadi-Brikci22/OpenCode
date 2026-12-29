@@ -4,3 +4,10 @@ __pycache__/
 .venv/
 node_modules/
 .DS_Store
+auth.json
+service.json
+*.db
+*.db-shm
+*.db-wal
+*.db.bak*
+_archive/

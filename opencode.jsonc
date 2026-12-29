@@ -1,0 +1,54 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/muse-ember-1.1-free",
+  "default_agent": "orchestrator",
+  "experimental": {
+    "subagent_depth": 2
+  },
+  "mcp": {
+    "servers": {
+      "computer-use": {
+        "type": "local",
+        "command": [
+          "C:\\laragon\\bin\\nodejs\\node-v22\\node.exe",
+          "C:\\laragon\\bin\\nodejs\\node-v22\\node_modules\\open-computer-use\\bin\\open-computer-use",
+          "mcp"
+        ],
+        "protocol": "legacy",
+        "environment": {
+          "OPEN_COMPUTER_USE_ALLOW_GLOBAL_POINTER_FALLBACKS": "1"
+        }
+      }
+    }
+  },
+  "agents": {
+    "orchestrator": {
+      "mode": "primary"
+    },
+    "dev-lead": {
+      "mode": "subagent"
+    },
+    "dev-back": {
+      "mode": "subagent"
+    },
+    "dev-front": {
+      "mode": "subagent"
+    },
+    "dev-fullstack": {
+      "mode": "subagent"
+    },
+    "dev-qa": {
+      "mode": "subagent"
+    },
+    "dev-security": {
+      "mode": "subagent"
+    },
+    "erp-analyst": {
+      "mode": "subagent"
+    },
+    "learning": {
+      "mode": "subagent"
+    },
+    "cs-tutor": { "mode": "subagent" }
+  }
+}
