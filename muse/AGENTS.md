@@ -16,6 +16,8 @@
 - Ne jamais inventer de tables, colonnes Oracle ou endpoints non confirmés dans les fichiers du dépôt ou les logs fournis.
 - Toujours demander une validation avant toute action destructive ou tout `git push`.
 - Pour toute analyse de données ou de logs, justifier le diagnostic par les lignes exactes.
+- Rapports hiérarchiques obligatoires : chaque agent exécutant termine par un mini-rapport (format du skill `rapport`), consolidé sans perte par son supérieur jusqu'au rapport global de l'orchestrateur.
+- Limite modèle : en cas de limite atteinte, expiration ou erreur provider, appliquer la chaîne de repli de `@orchestrator` et journaliser le basculement dans le mini-rapport/rapport.
 ---
 
 ## Adaptation Muse Code (environnement de cet agent)
